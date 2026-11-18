@@ -99,11 +99,11 @@ test("preprints precede retained coverage and errata, including PDF-backed sourc
   assert.match(erratum.highlightsHtml.join(" "), /Erratum:.*019901/);
 });
 
-test("reviewed Nature article uses published title and year while preserving captured identity", () => {
+test("reviewed Nature article uses final journal citation while preserving captured identity", () => {
   const publication = byId("superradiant-charge-density-waves-in-a-driven-cavity-matter-hybrid");
   const display = getPublicationDisplay(publication);
   assert.equal(display.titleHtml, "Superradiant charge density waves in a driven hybrid cavity-matter system");
-  assert.match(display.journalHtml, /s41467-026-78382-3.*Nature Communications \(2026\)/);
+  assert.match(display.journalHtml, /s41467-026-78382-3.*Nature Communications <strong>17<\/strong>, 11769 \(2026\)/);
   assert.match(display.preprintHtml, /arXiv:2603.28432/);
   assert.equal(publication.yearLabel, "Publication year");
   assert.equal(publication.title, "Superradiant Charge Density Waves in a Driven Cavity-Matter Hybrid");

@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-06",
+  "reviewedOn": "2026-11-18",
   "policy": "Apply reviewed publication projects and primary-citation years consistently without modifying captured content. Unlisted records retain audited source projects/year. Preserve source order within the same publication year. Keep the 2006 primary conference year for Precision measurement; its separate 2007 republication remains in the full citation. Reviewed display titles and journal destinations are presentation metadata; immutable captured identities and citation HTML remain intact. October 29 normalization removes displayed PDF download links while preserving archived files, citation text, authors, preprints, and highlight text. November 5 author identity review corrects authorPaths and two incorrect citation bylines; both publication details and person publication lists use the same curated authorPaths. Archived source fields remain unchanged. November 6 copy-edit review adds exact citation replacements for grammar, punctuation, initials, and invisible artifacts. Captured records remain immutable; scientific citation markup is retained when a separate plain heading title is supplied.",
   "catalogs": {
     "dysprosium": {
@@ -54,16 +54,18 @@
       ],
       "evidence": "2026 theory proposes optically driven transition-metal dichalcogenides inside a cavity, controlling electronic charge-density order: CavMat.",
       "yearLabel": "Publication year",
-      "yearEvidence": "Nature primary article page reports published 19 October 2026 and cites Nat Commun (2026), DOI 10.1038/s41467-026-78382-3. It is an early accepted manuscript; no volume or article number is supplied. Preserve arXiv:2603.28432.",
+      "yearEvidence": "Nature primary article page reports published 19 October 2026 and now supplies the final citation Nature Communications 17, 11769 (2026), DOI 10.1038/s41467-026-78382-3. Preserve arXiv:2603.28432.",
       "displayTitle": "Superradiant charge density waves in a driven hybrid cavity-matter system",
-      "journalCitationHtml": "<a href=\"https://www.nature.com/articles/s41467-026-78382-3\">Nature Communications (2026)</a>",
+      "journalCitationHtml": "<a href=\"https://www.nature.com/articles/s41467-026-78382-3\">Nature Communications <strong>17</strong>, 11769 (2026)</a>",
       "year": 2026,
       "citationEvidence": {
-        "verifiedOn": "2026-10-29",
+        "verifiedOn": "2026-11-18",
         "url": "https://www.nature.com/articles/s41467-026-78382-3",
         "doi": "10.1038/s41467-026-78382-3",
         "published": "2026-10-19",
-        "status": "Early accepted article, pending final Version of Record; no volume/article number shown."
+        "volume": "17",
+        "articleNumber": "11769",
+        "status": "Final published citation verified against the publisher's Cite this article block and metadata; title and author order are unchanged."
       }
     },
     "publication-raman-phonon-polariton-condensation-in-a-transversely-pumped-cavity": {

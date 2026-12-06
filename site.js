@@ -85,7 +85,6 @@ function filter() {
   records.forEach((record) => {
     record.hidden = !visible.has(record);
   });
-  let visibleYearIndex = 0;
   document.querySelectorAll("[data-year]").forEach((group) => {
     const visibleCount = group.querySelectorAll(
       "[data-record]:not([hidden])",
@@ -94,10 +93,7 @@ function filter() {
     const yearCount = group.querySelector("[data-year-count]");
     if (yearCount)
       yearCount.textContent = `${visibleCount} ${visibleCount === 1 ? "publication" : "publications"}`;
-    if (!group.hidden) {
-      group.open = Boolean(query) || visibleYearIndex < 2;
-      visibleYearIndex++;
-    }
+    if (!group.hidden) group.open = true;
   });
   const status = document.querySelector("[data-result-count]");
   if (status) {

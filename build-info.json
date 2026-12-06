@@ -1,7 +1,7 @@
 {
   "basePath": "",
   "origin": "https://levlab.stanford.edu",
-  "builtAt": "2026-11-18T22:54:41.475Z",
+  "builtAt": "2026-12-06T22:11:56.844Z",
   "contentHash": "c56cc23339da298e01554f4f8ad561c57a263a9c046474262377912251b05fd9",
   "publicationCurationHash": "d2c6e5d3b8dee7182f90518f2798643109acfb4a31a5744b7b3c709d16d2877f",
   "publicationAuthorReviewHash": "8a6b23ab058080f3884f5a95688879f77c514b7d91373e49fd708aa266847785",
@@ -534,7 +534,7 @@
   },
   "publication": {
     "branch": "main",
-    "sourceCommit": "042b82fbcf6b26e849093e70fd0cd88d3224fc1e",
+    "sourceCommit": "415ab67ffeb65d9e2d836693dfc1df06a2294a14",
     "method": "branch"
   }
 }

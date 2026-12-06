@@ -43,6 +43,8 @@ test("every generated page has accessible document landmarks and no Drupal admin
   for (const route of info.routes) {
     const content = html(route),
       tree = parse(content);
+    for (const group of all(tree, (node) => Object.hasOwn(node.attrs || {}, "data-year")))
+      assert.ok(Object.hasOwn(group.attrs, "open"), `${route}: every publication year starts expanded`);
     assert.equal(
       all(tree, (n) => n.tag === "h1").length,
       1,
@@ -606,8 +608,9 @@ test("directory, profiles and contact use consistent public-facing structures", 
   );
   assert.equal(
     years.filter((node) => Object.hasOwn(node.attrs, "open")).length,
-    2,
+    years.length,
   );
+  assert.match(html("/publications"), /data-filter="rubidium"[^>]*>Rb multimode cQED<\/button>/);
   assert.match(
     html("/node/651"),
     /Publication year<\/dt><dd><a[^>]+>2026<\/a>/,

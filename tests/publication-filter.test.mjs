@@ -97,7 +97,11 @@ function browser(url, { filtered = true } = {}) {
     search,
     window,
     history,
-    visible: () => records.filter((record) => !record.hidden).map((record) => record.id),
+    visible: () => {
+      if (filtered)
+        assert.ok(groups.every((group) => group.hidden || group.open), "Every matching publication year is expanded");
+      return records.filter((record) => !record.hidden).map((record) => record.id);
+    },
     click: (project) => buttons.find((button) => button.dataset.filter === project).click(),
     active: () => buttons.filter((button) => button.classes.has("active")).map((button) => button.dataset.filter),
     pressed: () => buttons.filter((button) => button.attributes["aria-pressed"] === "true").map((button) => button.dataset.filter),

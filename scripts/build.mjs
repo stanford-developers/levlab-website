@@ -484,7 +484,7 @@ function newsArchive(items, placeholder) {
 const labels = {
   all: "All publications",
   cavmat: "CavMat",
-  rubidium: "Rubidium",
+  rubidium: "Rb multimode cQED",
   dysprosium: "Dysprosium",
   sqcramscope: "SQCRAMscope",
 };
@@ -518,8 +518,8 @@ function publicationList(items, filters = true) {
       : ""
   }<div class="timeline">${years
     .map(
-      (year, i) =>
-        `<details data-year${i < 2 ? " open" : ""}><summary><span>${year}</span></summary><div class="timeline-items">${items
+      (year) =>
+        `<details data-year open><summary><span>${year}</span></summary><div class="timeline-items">${items
           .filter((p) => (p.year || "Other") === year)
           .map(
             (p) =>

@@ -1,10 +1,10 @@
 {
   "basePath": "",
   "origin": "https://levlab.stanford.edu",
-  "builtAt": "2026-12-06T22:11:56.844Z",
-  "contentHash": "c56cc23339da298e01554f4f8ad561c57a263a9c046474262377912251b05fd9",
-  "publicationCurationHash": "d2c6e5d3b8dee7182f90518f2798643109acfb4a31a5744b7b3c709d16d2877f",
-  "publicationAuthorReviewHash": "8a6b23ab058080f3884f5a95688879f77c514b7d91373e49fd708aa266847785",
+  "builtAt": "2026-12-18T22:00:43.859Z",
+  "contentHash": "7fefc6fd81020ad05e6da90e28b187008ef796c0af75bd04c8aec3f24db9dde1",
+  "publicationCurationHash": "8712639d5cf74dfe68762706b03b03f5c2d3f9fb58b09a841306b16fe4760ec7",
+  "publicationAuthorReviewHash": "1d7c06ea4239fc96cdefc40984d93fabdf42b0e2b210c8ac859c752176a04f2e",
   "newsCurationHash": "7311dcdc3380b47ebe253ae0765dabcb0ac5b53773ac755b16a1fc678d2ea0b0",
   "externalLinkCurationHash": "9390410832535a190d036a0109987d44c3ce4ff268ef9f96e437283e4b0e9c3f",
   "profileCopyEditsHash": "d972105829b8f2116150bc6730bfa1b63f3707f0c3d2f36649c12bf472ccec35",
@@ -214,6 +214,7 @@
     "/people/mr-brett-harvey",
     "/people/mr-tudor-ciobanu",
     "/people/mr-cristian-zanoci",
+    "/publications/imaging-spin-glass-formation-one-flip-at-a-time",
     "/node/651",
     "/node/637",
     "/node/649",
@@ -527,14 +528,14 @@
     "/home"
   ],
   "counts": {
-    "pages": 515,
-    "publications": 86,
+    "pages": 516,
+    "publications": 87,
     "news": 98,
     "people": 62
   },
   "publication": {
     "branch": "main",
-    "sourceCommit": "415ab67ffeb65d9e2d836693dfc1df06a2294a14",
+    "sourceCommit": "b4f3858c805b76388a9135ae9b0e98149e21b56e",
     "method": "branch"
   }
 }

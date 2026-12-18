@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-18",
+  "reviewedOn": "2026-12-18",
   "policy": "Apply reviewed publication projects and primary-citation years consistently without modifying captured content. Unlisted records retain audited source projects/year. Preserve source order within the same publication year. Keep the 2006 primary conference year for Precision measurement; its separate 2007 republication remains in the full citation. Reviewed display titles and journal destinations are presentation metadata; immutable captured identities and citation HTML remain intact. October 29 normalization removes displayed PDF download links while preserving archived files, citation text, authors, preprints, and highlight text. November 5 author identity review corrects authorPaths and two incorrect citation bylines; both publication details and person publication lists use the same curated authorPaths. Archived source fields remain unchanged. November 6 copy-edit review adds exact citation replacements for grammar, punctuation, initials, and invisible artifacts. Captured records remain immutable; scientific citation markup is retained when a separate plain heading title is supplied.",
   "catalogs": {
     "dysprosium": {
@@ -24,6 +24,15 @@
     }
   },
   "overrides": {
+    "publication-imaging-spin-glass-formation-one-flip-at-a-time": {
+      "title": "Imaging spin-glass formation one flip at a time",
+      "projects": [
+        "rubidium"
+      ],
+      "evidence": "The multimode-cavity spin-glass experiment belongs to the Rubidium project. Primary source: https://arxiv.org/abs/2612.29433",
+      "yearLabel": "Preprint year",
+      "yearEvidence": "arXiv records the first submission on 17 December 2026."
+    },
     "publication-a-cryogenic-apparatus-for-coupling-two-dimensional-materials-to-a-confocal-multimode-optical-cavity": {
       "title": "A cryogenic apparatus for coupling two-dimensional materials to a confocal multimode optical cavity",
       "projects": [

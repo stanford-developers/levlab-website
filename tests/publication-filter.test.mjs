@@ -119,7 +119,7 @@ const idsFor = (project) => publications
   .map((publication) => publication.id);
 
 test("each project URL selects its button and shows the curated publication set", () => {
-  const totals = { dysprosium: 28, rubidium: 21, cavmat: 3, sqcramscope: 6 };
+  const totals = { dysprosium: 28, rubidium: 22, cavmat: 3, sqcramscope: 6 };
   for (const [project, total] of Object.entries(totals)) {
     const page = browser(`/levlab-website/publications/?project=${project}`);
     assert.deepEqual(page.active(), [project]);

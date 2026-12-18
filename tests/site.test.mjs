@@ -6,7 +6,7 @@ import os from "node:os";
 import vm from "node:vm";
 import { createHash } from "node:crypto";
 import { spawnSync } from "node:child_process";
-import { parse, all, sanitize } from "../scripts/html.mjs";
+import { parse, all, byClass, sanitize, text } from "../scripts/html.mjs";
 import { createAssetResolver } from "../scripts/assets.mjs";
 import { curateNews } from "../scripts/news-curation.mjs";
 import {
@@ -158,7 +158,7 @@ test("full publication citations and corrected 2026 papers are preserved", () =>
     "Do not apply the newer paper's highlight to the older unrelated paper",
   );
 });
-test("all 86 publication classifications and primary-citation years agree across surfaces", () => {
+test("publication classifications and primary-citation years agree across surfaces", () => {
   const review = JSON.parse(
     fs.readFileSync("data/publication-review.json", "utf8"),
   );
@@ -191,7 +191,7 @@ test("all 86 publication classifications and primary-citation years agree across
   );
   assert.deepEqual(totals, {
     dysprosium: 28,
-    rubidium: 21,
+    rubidium: 22,
     cavmat: 3,
     sqcramscope: 6,
   });
@@ -294,6 +294,27 @@ test("all 86 publication classifications and primary-citation years agree across
   assert.match(html(find("fabrication-of-micro-magnetic").path), /Pre-LevLab/);
   assert.match(html(find("superradiant-charge-density").path), /Publication year/);
   assert.match(html(find("superradiant-charge-density").path), /s41467-026-78382-3/);
+});
+
+test("the Rubidium spin-glass preprint leads its project preview and links to arXiv from the full citation", () => {
+  const title = "Imaging spin-glass formation one flip at a time";
+  const route = "/publications/imaging-spin-glass-formation-one-flip-at-a-time";
+  const project = parse(html("/research/rubidium"));
+  const preview = byClass(project, "publication-cards")[0];
+  const previewLink = all(preview, (node) => node.tag === "a")[0];
+  assert.equal(text(previewLink), title);
+  assert.equal(previewLink.attrs.href, info.basePath + route + "/");
+
+  for (const page of ["/publications", "/publications/2026", publicationCatalogs.rubidium.path, route]) {
+    const tree = parse(html(page));
+    const citation = byClass(tree, "publication-citation").find((entry) =>
+      text(byClass(entry, "publication-title")[0]) === title,
+    );
+    assert.ok(citation, page);
+    assert.equal(byClass(citation, "publication-journal").length, 0, page);
+    const links = all(citation, (node) => node.tag === "a" && node.attrs.href === "https://arxiv.org/abs/2612.29433");
+    assert.deepEqual(links.map(text), ["arXiv:2612.29433"], page);
+  }
 });
 
 test("news and people are complete and project associations render", () => {

@@ -211,6 +211,27 @@
   ],
   "publications": [
     {
+      "id": "publication-imaging-spin-glass-formation-one-flip-at-a-time",
+      "title": "Imaging spin-glass formation one flip at a time",
+      "citationHtml": "<p>David Atri Schuller, Giulia Z. Socolof, Deven P. Bowman, Rin Kuroda, Surya Ganguli, Sarang Gopalakrishnan, Jonathan Keeling, Brendan P. Marsh, and Benjamin L. Lev<br><strong>Imaging spin-glass formation one flip at a time</strong><br><a href=\"https://arxiv.org/abs/2612.29433\">arXiv:2612.29433</a></p>",
+      "year": 2026,
+      "projects": [],
+      "sourcePaths": [],
+      "path": "/publications/imaging-spin-glass-formation-one-flip-at-a-time",
+      "date": "2026-12-17",
+      "authorPaths": [
+        "/people/mr-david-atri-schuller",
+        "/node/631",
+        "/node/632",
+        "/node/644",
+        "/people/mr-brendan-marsh",
+        "/people/person-3-0"
+      ],
+      "attachments": [],
+      "metadataHtml": "",
+      "sectionDisplay": ""
+    },
+    {
       "id": "publication-a-cryogenic-apparatus-for-coupling-two-dimensional-materials-to-a-confocal-multimode-optical-cavity",
       "title": "A cryogenic apparatus for coupling two-dimensional materials to a confocal multimode optical cavity",
       "citationHtml": "<p>H. S. Hiller, P. D. Parakh, S. H. Aronson, K. Maeda, D. Lao, J. Stewart, Z.<br>She, J. Wang, X. Xu, T. Heinz, and B. L. Lev,<br><strong>A cryogenic apparatus for coupling two-dimensional materials to a confocal multimode optical cavity</strong><br><a href=\"https://doi.org/10.1063/5.0345897\">Review of Scientific Instruments <strong>97</strong>, 093909 (2026).</a><br><a href=\"https://arxiv.org/abs/2605.28815v1\">arXiv:2605.28815</a>  <a href=\"https://pubs.aip.org/aip/rsi/article-pdf/doi/10.1063/5.0345897/21154793/093909_1_5.0345897.pdf\">pdf</a></p>\n",

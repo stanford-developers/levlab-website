@@ -12,14 +12,19 @@ const source = JSON.parse(fs.readFileSync(new URL("../data/content.json", import
 const publications = curatePublications(source.publications);
 const byId = (suffix) => publications.find((publication) => publication.id === `publication-${suffix}`);
 
-test("all captured citations have title, authors, journal and no PDF destinations", () => {
+test("all citations have title, authors, a journal or preprint link, and no PDF destinations", () => {
   for (const publication of publications) {
     const display = getPublicationDisplay(publication);
     assert.ok(text(parse(display.titleHtml)), `${publication.id}: title`);
     assert.ok(text(parse(display.authorsHtml)), `${publication.id}: authors`);
-    assert.ok(text(parse(display.journalHtml)), `${publication.id}: journal`);
-    assert.equal(all(parse(display.journalHtml), (node) => node.tag === "a").length, 1, `${publication.id}: linked complete journal citation`);
-    assert.doesNotMatch(text(parse(display.journalHtml)), /\.\s*$/, `${publication.id}: journal period`);
+    if (publication.yearLabel === "Preprint year") {
+      assert.equal(display.journalHtml, "", `${publication.id}: preprint-only citation`);
+      assert.equal(all(parse(display.preprintHtml), (node) => node.tag === "a").length, 1, `${publication.id}: linked preprint citation`);
+    } else {
+      assert.ok(text(parse(display.journalHtml)), `${publication.id}: journal`);
+      assert.equal(all(parse(display.journalHtml), (node) => node.tag === "a").length, 1, `${publication.id}: linked complete journal citation`);
+      assert.doesNotMatch(text(parse(display.journalHtml)), /\.\s*$/, `${publication.id}: journal period`);
+    }
     const html = formatPublicationCitation(publication);
     const links = all(parse(html), (node) => node.tag === "a");
     for (const link of links) {

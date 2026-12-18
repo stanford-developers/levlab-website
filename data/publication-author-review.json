@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-06",
+  "reviewedOn": "2026-12-18",
   "policy": "Manually reviewed author identities against paper bylines. Preserve intentional citation initials/et al. and source identities. Re-review changed citations, associations, and the people inventory; never regenerate this ledger from unchecked imported fields.",
   "people": [
     {
@@ -252,6 +252,42 @@
     }
   ],
   "publications": {
+    "publication-imaging-spin-glass-formation-one-flip-at-a-time": {
+      "title": "Imaging spin-glass formation one flip at a time",
+      "authorsText": "David Atri Schuller, Giulia Z. Socolof, Deven P. Bowman, Rin Kuroda, Surya Ganguli, Sarang Gopalakrishnan, Jonathan Keeling, Brendan P. Marsh, and Benjamin L. Lev",
+      "authorProfiles": [
+        {
+          "path": "/people/mr-david-atri-schuller",
+          "name": "David Atri Schuller"
+        },
+        {
+          "path": "/node/631",
+          "name": "Giulia Socolof"
+        },
+        {
+          "path": "/node/632",
+          "name": "Deven Bowman"
+        },
+        {
+          "path": "/node/644",
+          "name": "Rin Kuroda"
+        },
+        {
+          "path": "/people/mr-brendan-marsh",
+          "name": "Brendan Marsh"
+        },
+        {
+          "path": "/people/person-3-0",
+          "name": "Benjamin Lev"
+        }
+      ],
+      "evidence": [
+        {
+          "type": "primary-byline",
+          "url": "https://arxiv.org/abs/2612.29433"
+        }
+      ]
+    },
     "publication-a-cryogenic-apparatus-for-coupling-two-dimensional-materials-to-a-confocal-multimode-optical-cavity": {
       "title": "A cryogenic apparatus for coupling two-dimensional materials to a confocal multimode optical cavity",
       "authorsText": "H. S. Hiller, P. D. Parakh, S. H. Aronson, K. Maeda, D. Lao, J. Stewart, Z. She, J. Wang, X. Xu, T. Heinz, and B. L. Lev",
